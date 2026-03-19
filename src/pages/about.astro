@@ -1,0 +1,124 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About Us" description="The vision behind Clarifid's glass-box AI. Meet the team building the invisible module for global lending.">
+  <section class="pt-32 pb-24 mesh-gradient-refined border-b border-slate-100 relative overflow-hidden">
+    <div class="container-wide relative z-10">
+      <div class="max-w-4xl animate-fade-in text-left">
+        <div class="inline-flex items-center gap-2 rounded-full border border-slate-200/40 bg-slate-50 px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.4em] text-slate-900 shadow-sm">
+           Vision: Explainable Intelligence v4.0
+        </div>
+        <h1 class="mt-12 text-6xl font-black text-slate-900 md:text-8xl tracking-tighter leading-[0.85] uppercase italic">Our Vision.<br/>Clearer.</h1>
+        <p class="mt-12 max-w-xl text-2xl leading-relaxed text-slate-400 font-bold tracking-tight italic">
+          We believe fraud shouldn't be a black box. Our mission is to provide the world's most transparent forensic layer for high-stakes lending.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white relative">
+    <div class="container-wide border-b border-slate-100 pb-32">
+       <div class="grid gap-24 lg:grid-cols-2 lg:items-center">
+          <div class="space-y-12">
+             <h2 class="text-5xl md:text-7xl font-black tracking-tighter text-slate-900 uppercase leading-[0.85] italic">The Clarifid <br/>Philosophy.</h2>
+             <p class="text-xl text-slate-500 font-bold leading-relaxed italic">Most AI systems are optimized for accuracy at the cost of explainability. In high-value lending asset classes like mortgage and auto, this is a regulatory dead-end. A score without an explanation is a liability.</p>
+             <p class="text-xl text-slate-500 font-bold leading-relaxed italic">Clarifid was built from the ground up to prioritize <strong>Traceable Reasoning Paths (TRP)</strong>. We don't just tell you 'Risk'—we provide the machine-readable evidence for exactly why every decision was made.</p>
+          </div>
+          <div class="p-16 rounded-[3rem] bg-slate-50 border border-slate-100 shadow-2xl relative overflow-hidden group">
+             <div class="space-y-16">
+                {[
+                  { t: "Transparency First", d: "Auditability is our core feature, not an afterthought. Every inference is rooted in auditable proof anchors." },
+                  { t: "Lending Native", d: "Designed specifically for the complexities of high-value lending—mortgage, auto, and personal credit." },
+                  { t: "Data Sovereignty", d: "PII remains on your infrastructure—our edge-native sidecar architecture ensures zero data persistence on our nodes." }
+                ].map(item => (
+                  <div class="group hover:translate-x-4 transition-transform">
+                    <h4 class="text-2xl font-black text-slate-900 tracking-tighter uppercase mb-4 italic leading-none">{item.t}</h4>
+                    <p class="text-base text-slate-400 font-bold tracking-tight italic leading-relaxed">{item.d}</p>
+                  </div>
+                ))}
+             </div>
+          </div>
+       </div>
+    </div>
+
+    <!-- The Forensic Standard: Added Content -->
+    <div class="container-wide pt-32">
+       <div class="grid lg:grid-cols-3 gap-16 mb-32">
+          <div class="space-y-8">
+             <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 border-b border-slate-100 pb-2 inline-block">The Problem</h4>
+             <h3 class="text-4xl font-black text-slate-900 uppercase tracking-tighter leading-[0.85] italic uppercase">Score <br/>Fragility.</h3>
+             <p class="text-lg text-slate-500 font-bold italic tracking-tight leading-relaxed">Traditional fraud scoring models decay over time as attackers evolve. Without knowing the 'Why' behind a score, lenders are constantly chasing false positives and missing new synthetic patterns.</p>
+          </div>
+          <div class="space-y-8">
+             <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 border-b border-slate-100 pb-2 inline-block">The Forensic Standard</h4>
+             <h3 class="text-4xl font-black text-slate-900 uppercase tracking-tighter leading-[0.85] italic uppercase">Reasoning <br/>Resilience.</h3>
+             <p class="text-lg text-slate-500 font-bold italic tracking-tight leading-relaxed">By breaking down decisions into atomic reasoning steps, Clarifid remains resilient to adversarial evolution. We track the 'Logic' of the fraudster, not just the 'Result'.</p>
+          </div>
+          <div class="space-y-8">
+             <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 border-b border-slate-100 pb-2 inline-block">The Scale</h4>
+             <h3 class="text-4xl font-black text-slate-900 uppercase tracking-tighter leading-[0.85] italic uppercase">Mesh <br/>Linkage.</h3>
+             <p class="text-lg text-slate-500 font-bold italic tracking-tight leading-relaxed">Operating as a global mesh network, Clarifid identifies fraud rings across thousands of partner nodes in real-time—stopping clusters before they reach critical mass.</p>
+          </div>
+       </div>
+
+       <div class="p-16 rounded-[3rem] bg-slate-950 text-white relative overflow-hidden group">
+          <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-16">
+             <div class="max-w-2xl">
+                <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-500 mb-8 font-mono">LOCATION_STATUS: ACTIVE</h4>
+                <h2 class="text-5xl md:text-7xl font-black tracking-tighter uppercase leading-[0.8] italic mb-8">Toronto.<br/>Global Scale.</h2>
+                <p class="text-xl text-slate-400 font-bold italic tracking-tight leading-relaxed">Headquartered in Toronto's AI corridor. Scaling worldwide with a mission to eliminate fraud opacity.</p>
+             </div>
+             <div class="grid gap-10">
+                {[
+                  { title: "Inference R&D", loc: "Toronto" },
+                  { title: "Edge Analytics", loc: "San Francisco" },
+                  { title: "Signal Hub", loc: "New York" }
+                ].map(loc => (
+                  <div class="flex items-center justify-between gap-16 border-b border-white/5 pb-4 group cursor-default">
+                     <span class="text-xs font-black uppercase tracking-widest text-slate-500 group-hover:text-black transition-colors">{loc.title}</span>
+                     <span class="text-xs font-mono font-black italic">{loc.loc}</span>
+                  </div>
+                ))}
+             </div>
+          </div>
+       </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-black text-white relative border-y border-white/5">
+     <div class="container-wide">
+        <div class="flex flex-col lg:flex-row items-end justify-between gap-12 mb-24">
+           <div class="max-w-3xl">
+              <h2 class="text-6xl md:text-8xl font-black tracking-tighter uppercase italic leading-[0.8] mb-8">Specialized.<br/>Auditable.</h2>
+              <p class="text-2xl text-slate-500 font-black tracking-tighter uppercase italic leading-none">Bridge the gap between AI and regulation.</p>
+           </div>
+        </div>
+        <div class="grid gap-12 md:grid-cols-3">
+           {[
+             { title: "Infrastructure", desc: "Building the global backbone for zero-latency edge-native inference." },
+             { title: "Forensic R&D", desc: "Specialists in XAI (Explainable AI) and deep biometric signal processing." },
+             { title: "Compliance Hub", desc: "Hardening our models for global regulatory standards—GDPR, FCRA, and beyond." }
+           ].map(team => (
+             <div class="p-12 border border-white/10 bg-white/5 rounded-[2.5rem] group hover:border-white transition-all shadow-xl">
+                <h4 class="text-3xl font-black tracking-tighter text-black uppercase italic mb-6 leading-none">{team.title}</h4>
+                <p class="text-base text-slate-400 font-bold italic tracking-tight leading-relaxed">{team.desc}</p>
+             </div>
+           ))}
+        </div>
+     </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-40 bg-slate-950 text-white text-center relative overflow-hidden">
+    <div class="container-wide">
+      <h2 class="text-6xl md:text-[9.5rem] font-black tracking-tighter uppercase italic leading-[0.8]">Join the Vision.</h2>
+      <p class="mt-10 mx-auto max-w-xl text-2xl text-slate-500 font-bold tracking-tight italic leading-relaxed uppercase">We're expanding our pilot tracks for Q3 2026. Secure your forensic sidecar instance.</p>
+      <div class="mt-16">
+        <a href="/contact" class="inline-flex h-20 items-center justify-center rounded-full bg-white px-14 text-[11px] font-black uppercase tracking-[0.4em] text-slate-900 transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-white/20">
+          Secure Pilot Slot →
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

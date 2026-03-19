@@ -1,0 +1,142 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Security & Compliance" description="Enterprise-grade security, SOC2 readiness, GDPR/CCPA compliance, and edge-native data residency.">
+  <section class="pt-32 pb-24 mesh-gradient-refined border-b border-slate-100 relative overflow-hidden">
+    <div class="container-wide relative z-10">
+      <div class="max-w-4xl animate-fade-in text-left">
+        <div class="inline-flex items-center gap-2 rounded-full border border-slate-200/40 bg-slate-50 px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.4em] text-slate-900 shadow-sm">
+           Security: Zero Persistence Stack v4.0
+        </div>
+        <h1 class="mt-12 text-6xl font-black text-slate-900 md:text-8xl tracking-tighter leading-[0.85] uppercase italic">Security.<br/>Proven.</h1>
+        <p class="mt-12 max-w-xl text-2xl leading-relaxed text-slate-400 font-bold tracking-tight italic">
+          Trust is built on transparency and non-persistence. We process everything, store nothing.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white relative">
+    <div class="container-wide border-b border-slate-100 pb-32">
+      <div class="grid gap-24 lg:grid-cols-2 lg:items-center">
+         <div class="space-y-12">
+            <h2 class="text-4xl md:text-7xl font-black tracking-tighter text-slate-900 mb-8 uppercase leading-[0.85] italic">Hardened by <br/>Design.</h2>
+            <p class="text-xl text-slate-500 font-bold leading-relaxed mb-8 italic">We believe in private-by-design architecture. Our edge-native inference engine processes identity signals within hardware-anchored secure enclaves, ensuring that even our own engineers cannot access raw applicant data.</p>
+            <div class="grid gap-10 border-l-4 border-slate-900 pl-10 mt-16">
+               {[
+                 { t: "GDPR / CCPA / PIPEDA", d: "Strict data sovereignty at the local node level. PII never crosses international borders." },
+                 { t: "SOC2 TYPE 2 Readiness", d: "Rigorous internal controls, third-party penetration testing, and continuous monitoring." },
+                 { t: "mTLS & AES-9000", d: "End-to-end encrypted tunnels for all sidecar communication. Zero decipherable PII at rest." }
+               ].map(benefit => (
+                 <div class="group hover:translate-x-4 transition-transform">
+                    <h4 class="text-2xl font-black text-slate-900 tracking-tighter uppercase italic leading-none mb-3">{benefit.t}</h4>
+                    <p class="text-base text-slate-400 font-bold italic tracking-tight leading-relaxed">{benefit.d}</p>
+                 </div>
+               ))}
+            </div>
+         </div>
+         <div class="space-y-8">
+            <div class="p-12 border border-slate-100 bg-slate-50 rounded-[2.5rem] hover:bg-white hover:shadow-2xl transition-all group">
+               <div class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-300 mb-8 group-hover:text-black transition-colors italic">S_NODE_ZERO</div>
+               <h3 class="text-3xl font-black text-slate-900 tracking-tighter mb-4 uppercase italic">Zero Persistence</h3>
+               <p class="text-lg text-slate-500 font-bold italic tracking-tight leading-relaxed">Identity signals are hashed, analyzed, and discarded within milliseconds of an outcome. We never build shadow profiles or persistent PII stores.</p>
+            </div>
+            <div class="p-12 border border-slate-100 bg-slate-50 rounded-[2.5rem] hover:bg-white hover:shadow-2xl transition-all group">
+               <div class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-300 mb-8 group-hover:text-black transition-colors italic">S_NODE_TEE</div>
+               <h3 class="text-3xl font-black text-slate-900 tracking-tighter mb-4 uppercase italic">Secure Enclaves</h3>
+               <p class="text-lg text-slate-500 font-bold italic tracking-tight leading-relaxed">Model inference happens in isolated memory segments (SGX/TEE), protected from local OS exposure and hypervisor access.</p>
+            </div>
+            <div class="p-12 bg-slate-950 text-white rounded-[2.5rem] shadow-2xl relative overflow-hidden group">
+               <div class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-700 mb-8 group-hover:text-black transition-colors italic">S_NODE_LOG</div>
+               <h3 class="text-3xl font-black tracking-tighter mb-4 text-white uppercase italic">Audit Integrity</h3>
+               <p class="text-lg text-slate-400 font-bold italic tracking-tight leading-relaxed">Every decision reasoning path is cryptographically signed, providing an immutable, non-repudiable record for compliance reviews.</p>
+            </div>
+         </div>
+      </div>
+    </div>
+
+    <!-- Data Sovereignty Map: Added Content -->
+    <div class="container-wide pt-32">
+       <div class="grid lg:grid-cols-2 gap-24 items-start">
+          <div class="space-y-12">
+             <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 border-b border-slate-100 pb-2 inline-block">The Privacy Loop</h4>
+             <h2 class="text-5xl md:text-[6.5rem] font-black text-slate-900 tracking-tighter uppercase leading-[0.85] italic mb-10">PII <br/>Sovereignty.</h2>
+             <p class="text-xl text-slate-500 font-bold italic tracking-tight leading-relaxed">By decoupling identity markers from their raw values at the edge, Clarifid ensures that the 'Human' is never exposed, while the 'Signal' remains forensic-grade.</p>
+             <div class="grid gap-8">
+                {[
+                  { t: "Hardware-Rooted Trust", d: "Cryptographic keys managed by secure enclaves, never visible to Clarifid staff." },
+                  { t: "Differential Privacy", d: "Noise injections at the signal layer that prevent re-identification while preserving fraud accuracy." },
+                  { t: "GDPR Articles 22 & 35", d: "Full compliance with automated decision-making and high-risk processing transparency." }
+                ].map(item => (
+                  <div class="flex items-center gap-6 group">
+                     <div class="size-2 rounded-full bg-black shadow-[0_0_12px_#10b981]"></div>
+                     <div class="border-b border-slate-100 pb-4 flex-1 group-hover:border-slate-900 transition-all">
+                        <p class="text-xs font-black uppercase tracking-widest text-slate-900">{item.t}</p>
+                        <p class="text-sm text-slate-400 font-bold italic mt-1">{item.d}</p>
+                     </div>
+                  </div>
+                ))}
+             </div>
+          </div>
+          <div class="bg-slate-50 rounded-[3rem] p-16 border border-slate-100 relative overflow-hidden group">
+             <div class="relative z-10">
+                <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 mb-12 border-b border-slate-200 pb-4 inline-block">Security Compliance Visualizer</h4>
+                <div class="space-y-12">
+                   {['Identity Hashing (Edge)', 'Secure Handshake (mTLS)', 'Enclave Inference (SGX)', 'Reasoning Output (TRP)', 'Signal Discard (0 Persistence)'].map((step, idx) => (
+                     <div class="flex items-center gap-8 group/step">
+                        <span class="text-sm font-mono text-slate-300 font-black">0{idx + 1}</span>
+                        <div class="flex-1 h-px bg-slate-200 group-hover/step:bg-black transition-all"></div>
+                        <span class="text-xs font-black uppercase tracking-tighter italic text-slate-900">{step}</span>
+                     </div>
+                   ))}
+                </div>
+                <div class="mt-20 p-8 bg-white rounded-2xl border border-slate-200 shadow-sm">
+                   <div class="text-[9px] font-black uppercase tracking-widest text-slate-400 mb-4">Encryption Standard</div>
+                   <div class="text-2xl font-black text-slate-950 uppercase italic leading-none">AES-GCM-256_ACTIVE</div>
+                   <div class="mt-4 text-[9px] font-mono text-black">Node_Proof: PROVEN_ENCLAVE_ROOT</div>
+                </div>
+             </div>
+          </div>
+       </div>
+    </div>
+  </section>
+
+  <section class="py-32 bg-slate-950 text-white border-t border-white/5 relative overflow-hidden">
+     <div class="container-wide text-center">
+        <h2 class="text-5xl md:text-[8rem] font-black tracking-tighter text-white mb-10 uppercase italic leading-[0.8]">Compliance <br/>Anchors.</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20">
+           {['SOX-II', 'PIPEDA', 'GDPR', 'CCPA'].map(tag => (
+              <div class="flex flex-col items-center p-10 border border-white/5 bg-white/5 rounded-[2.5rem] group hover:border-black/50 hover:bg-white/10 transition-all shadow-xl">
+                 <span class="text-2xl font-black text-white tracking-tighter italic uppercase">{tag}</span>
+                 <span class="mt-4 text-[8px] font-black uppercase tracking-widest text-slate-600 group-hover:text-black transition-colors uppercase">Validated_Status</span>
+              </div>
+           ))}
+        </div>
+     </div>
+  </section>
+
+  <!-- CTA Hub -->
+  <section class="py-24 bg-white border-t border-slate-100">
+    <div class="container-wide">
+       <div class="flex flex-col md:flex-row items-center justify-between gap-16">
+          <div class="text-left flex-1">
+              <h2 class="text-5xl md:text-8xl font-black tracking-tighter uppercase leading-[0.8] italic">Trust <br/>Reports.</h2>
+              <p class="mt-10 text-xl text-slate-400 font-bold tracking-tight italic leading-relaxed uppercase">Request our SOC2 Type 2 report or security whitepaper under NDA.</p>
+              <div class="mt-16 group">
+                <a href="/contact" class="inline-flex h-16 items-center justify-center rounded-full bg-slate-950 px-12 text-[10px] font-black uppercase tracking-[0.4em] text-white transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-slate-950/20 italic">
+                  Inquire Whitepaper →
+                </a>
+              </div>
+          </div>
+          <div class="flex-1 max-w-sm w-full border-l border-slate-100 pl-16 py-8 hidden lg:block text-left group">
+             <div class="text-[10px] font-black tracking-[0.4em] text-slate-400 uppercase mb-10 italic">Forensic Trace</div>
+             <ul class="space-y-8">
+                <li><a href="/technology" class="text-3xl font-black text-slate-950 hover:text-black transition-colors uppercase tracking-tighter italic">Deep Tech Spec</a></li>
+                <li><a href="/developers" class="text-3xl font-black text-slate-950 hover:text-black transition-colors uppercase tracking-tighter italic">Integration API</a></li>
+             </ul>
+          </div>
+       </div>
+    </div>
+  </section>
+</Layout>

@@ -1,74 +1,168 @@
 ---
-import '../styles/global.css';
+import { ClientRouter } from "astro:transitions";
+import "../styles/global.css";
 
 interface Props {
   title: string;
   description?: string;
 }
 
-const { title, description = 'Explainable AI Fraud Intelligence for Lending. The transparent fraud shield that explains itself.' } = Astro.props;
+const {
+  title,
+  description = "Explainable AI Fraud Intelligence for Lending. The transparent fraud shield that explains itself.",
+} = Astro.props;
 ---
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
     <title>{title} | Clarifid</title>
+    <ClientRouter />
   </head>
-  <body class="min-h-screen bg-white text-slate-900 font-sans antialiased">
-    <header class="fixed top-0 left-0 right-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-sm">
-      <nav class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-        <a href="/" class="font-serif text-lg tracking-tight text-slate-900 hover:text-slate-600 transition-colors">
-          Clarifid
+  <body
+    class="min-h-screen bg-white text-slate-900 font-sans antialiased selection:bg-black selection:text-white overflow-x-hidden"
+  >
+    <header
+      class="fixed top-0 left-0 right-0 z-50 border-b border-slate-100 bg-white/80 backdrop-blur-xl"
+    >
+      <nav
+        class="container-wide flex items-center justify-between py-5 md:py-6"
+      >
+        <a
+          href="/"
+          class="group flex items-center gap-1.5 text-xl font-black tracking-tighter text-slate-900 transition-colors shrink-0 uppercase italic"
+        >
+          <span
+            class="size-4 md:size-5 rounded-full bg-black transition-transform group-hover:scale-110"
+          ></span>
+          Clarifid.
         </a>
-        <ul class="flex items-center gap-8 text-sm">
-          <li><a href="/" class="text-slate-500 hover:text-slate-900 transition-colors">Home</a></li>
-          <li><a href="/product" class="text-slate-500 hover:text-slate-900 transition-colors">Product</a></li>
-          <li><a href="/partners" class="text-slate-500 hover:text-slate-900 transition-colors">Partners</a></li>
-          <li><a href="/contact" class="text-slate-900 font-medium">Contact</a></li>
+        <ul class="flex items-center gap-4 md:gap-10">
+          <li class="hidden md:block">
+            <a
+              href="/product"
+              class="text-[9px] font-black uppercase tracking-[0.2em] text-slate-500 hover:text-slate-900 transition-colors"
+              >Product</a>
+          </li>
+          <li class="hidden lg:block">
+            <a
+              href="/technology"
+              class="text-[9px] font-black uppercase tracking-[0.2em] text-slate-500 hover:text-slate-900 transition-colors"
+              >Technology</a>
+          </li>
+          <li class="hidden md:block">
+            <a
+              href="/industries"
+              class="text-[9px] font-black uppercase tracking-[0.2em] text-slate-500 hover:text-slate-900 transition-colors"
+              >Industries</a>
+          </li>
+          <li class="hidden sm:block">
+            <a
+              href="/partners"
+              class="text-[9px] font-black uppercase tracking-[0.2em] text-slate-500 hover:text-slate-900 transition-colors"
+              >Partners</a>
+          </li>
+          <li>
+            <a
+              href="/contact"
+              class="inline-flex h-10 md:h-11 items-center justify-center rounded-full bg-black px-6 md:px-8 text-[9px] font-black uppercase tracking-[0.2em] text-white transition-all hover:scale-105 active:scale-95 shadow-lg shadow-black/10"
+            >
+              Inquiry
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
 
-    <main class="pt-16">
+    <main class="overflow-x-hidden pt-16">
       <slot />
     </main>
 
-    <footer class="mt-24 border-t border-slate-200">
-      <div class="mx-auto max-w-5xl px-6 py-12">
-        <div class="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
-          <div>
-            <span class="font-serif text-base text-slate-900">Clarifid</span>
-            <p class="mt-1 text-sm text-slate-500">Explainable AI Fraud Intelligence for Lending. Montreal, QC.</p>
+    <footer class="bg-black text-white py-24 border-t border-white/5 overflow-hidden relative">
+      <div class="container-wide relative z-10">
+        <div class="grid gap-20 lg:grid-cols-12">
+          <!-- Brand Column -->
+          <div class="lg:col-span-6 space-y-12">
+            <div>
+              <div class="flex items-center gap-2 text-4xl font-black tracking-tighter uppercase italic mb-8">
+                <span class="size-7 rounded-full bg-white"></span>
+                Clarifid.
+              </div>
+              <p class="text-xl text-slate-400 font-bold tracking-tight leading-relaxed italic max-w-lg">
+                The benchmark for explainable fraud intelligence. Hardened by design, transparent by principle. Sub-1ms inference for the global lending mesh.
+              </p>
+            </div>
+            <div class="pt-8 border-t border-white/5 inline-block pr-12">
+              <div class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-500 mb-4 italic">System_Status: ACTIVE</div>
+              <div class="flex gap-4">
+                <span class="size-2 rounded-full bg-white"></span>
+                <span class="font-mono text-[10px] text-slate-400 italic">NODE_VA_7.0_STABLE</span>
+              </div>
+            </div>
           </div>
-          <div class="flex gap-8 text-sm text-slate-500">
-            <a href="/product" class="hover:text-slate-900 transition-colors">Product</a>
-            <a href="/partners" class="hover:text-slate-900 transition-colors">Partners</a>
-            <a href="/contact" class="hover:text-slate-900 transition-colors">Contact</a>
+
+          <!-- Navigation Links -->
+          <div class="lg:col-span-6 grid grid-cols-2 sm:grid-cols-2 gap-y-16 gap-x-12 text-left">
+            <div>
+              <h5 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 mb-8 italic">Product</h5>
+              <ul class="space-y-4">
+                <li><a href="/product" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Spec v2.5</a></li>
+                <li><a href="/technology" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">XAI Engine</a></li>
+                <li><a href="/security" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Security</a></li>
+                <li><a href="/developers" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Developer Portal</a></li>
+              </ul>
+            </div>
+            <div>
+              <h5 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 mb-8 italic">Solutions</h5>
+              <ul class="space-y-4">
+                <li><a href="/solutions/mortgage" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Mortgage</a></li>
+                <li><a href="/solutions/auto" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Auto Loans</a></li>
+                <li><a href="/solutions/personal" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Personal</a></li>
+                <li><a href="/partners" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">OEM Program</a></li>
+              </ul>
+            </div>
+            <div>
+              <h5 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 mb-8 italic">Company</h5>
+              <ul class="space-y-4">
+                <li><a href="/about" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Our Vision</a></li>
+                <li><a href="/contact" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Headquarters</a></li>
+                <li><a href="/blog" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Insights Feed</a></li>
+                <li><a href="/careers" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Careers</a></li>
+              </ul>
+            </div>
+            <div>
+              <h5 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 mb-8 italic">Social</h5>
+              <ul class="space-y-4">
+                <li><a href="#" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">LinkedIn</a></li>
+                <li><a href="#" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">Twitter / X</a></li>
+                <li><a href="https://github.com" class="inline-block text-[13px] font-black uppercase italic hover:text-white hover:translate-x-2 transition-all">GitHub</a></li>
+              </ul>
+            </div>
           </div>
         </div>
-        <p class="mt-8 text-xs text-slate-400">Proprietary. All rights reserved.</p>
+
+        <div class="mt-24 pt-12 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-8">
+          <div class="flex gap-8 text-[9px] font-black uppercase tracking-[0.4em] text-slate-500 italic">
+            <span>© 2026 Clarifid AI</span>
+            <a href="/privacy" class="hover:text-white transition-colors">Privacy_Protocol</a>
+            <a href="/terms" class="hover:text-white transition-colors">Usage_Terms</a>
+          </div>
+          <div class="font-mono text-[9px] text-slate-500 tracking-widest uppercase italic">
+            Trace: <span class="text-slate-400">8921-FAD-001 / B_SPEC_V2.5</span>
+          </div>
+        </div>
       </div>
     </footer>
   </body>
 </html>
-
-<style is:global>
-  :root {
-    --font-serif: 'Instrument Serif', Georgia, serif;
-    --font-sans: 'Inter', system-ui, sans-serif;
-  }
-  body {
-    font-family: var(--font-sans);
-  }
-  .font-serif {
-    font-family: var(--font-serif);
-  }
-</style>

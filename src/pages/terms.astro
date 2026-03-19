@@ -1,0 +1,74 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Terms of Origin" description="Enterprise API usage terms and sidecar deployment requirements for Clarifid. Secure, traceable, and legally-hardened.">
+  <section class="pt-32 pb-24 mesh-gradient-refined border-b border-slate-100 relative overflow-hidden">
+    <div class="container-wide relative z-10 text-left animate-fade-in">
+      <div class="inline-flex items-center gap-2 rounded-full border border-slate-200/40 bg-slate-50 px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.4em] text-slate-900 shadow-sm">
+         Protocol: Terms_v4.0_REF
+      </div>
+      <h1 class="mt-12 text-6xl font-black text-slate-900 md:text-[9.5rem] tracking-tighter leading-[0.8] uppercase italic">Terms of <br/>Origin.</h1>
+      <p class="mt-12 max-w-2xl text-2xl leading-relaxed text-slate-400 font-bold tracking-tight italic">Understanding our 'Sidecar License' and high-fidelity signal usage requirements for global enterprise lending.</p>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white relative overflow-hidden">
+    <div class="container-wide">
+      <div class="grid gap-24 lg:grid-cols-2 lg:items-start">
+         <div class="space-y-24">
+            <div>
+               <h3 class="text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-none italic uppercase">01. License Scope</h3>
+               <p class="text-xl text-slate-500 font-bold leading-relaxed italic">Clarifid grants a non-exclusive, non-transferable license to deploy our proprietary inference kernels within your dedicated, hardware-isolated sidecar environments. All forensic logic remains the intellectual property of Clarifid.</p>
+            </div>
+            <div>
+               <h3 class="text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-none italic uppercase">02. Usage Boundaries</h3>
+               <p class="text-xl text-slate-500 font-bold leading-relaxed italic">Standard pilot licenses include up to 5,000 reasoning paths per month with a burst rate of 100 applications per second. Enterprise licenses are calculated based on 'Forensic Volume' and scale with your origination throughput.</p>
+            </div>
+            <div>
+               <h3 class="text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-none italic uppercase">03. Reasoning Integrity</h3>
+               <p class="text-xl text-slate-500 font-bold leading-relaxed italic">We maintain the right to cryptographically audit 'Reasoning Path' metadata to ensure the integrity of the global signal mesh. PII remains within your enclaved perimeter at all times.</p>
+            </div>
+         </div>
+
+         <div class="p-16 rounded-[3rem] bg-slate-50 border border-slate-100 shadow-2xl relative group overflow-hidden sticky top-32">
+            <h4 class="text-[10px] font-black tracking-[0.4em] uppercase text-slate-400 mb-12 pb-4 border-b border-slate-200 italic uppercase">Legal Infrastructure Benchmarks</h4>
+            <div class="space-y-12">
+               {[
+                 { t: "Acceptable Use", d: "Usage is strictly limited to high-value origination across mortgage, auto, and personal credit segments." },
+                 { t: "Service SLA", d: "Target of 99.98% availability for edge-native inference nodes with 24/7 forensic support." },
+                 { t: "Termination Loop", d: "30-day decommissioning notice for sidecar enclaves. Final audit report provided upon exit." },
+                 { t: "Node Sovereignty", d: "Lenders maintain absolute control over the physical/cloud location of their inference nodes." }
+               ].map(rule => (
+                 <div class="flex items-start gap-8 group/rule">
+                    <span class="size-2 rounded-full bg-slate-100 group-hover/rule:bg-black transition-colors mt-3"></span>
+                    <div class="flex-1">
+                       <h5 class="text-2xl font-black tracking-tighter text-slate-950 uppercase italic leading-none mb-3">{rule.t}</h5>
+                       <p class="text-base text-slate-400 font-bold italic tracking-tight leading-relaxed">{rule.d}</p>
+                    </div>
+                 </div>
+               ))}
+            </div>
+            <div class="mt-20 pt-10 border-t border-slate-200">
+               <div class="text-[9px] font-black uppercase tracking-widest text-slate-300 mb-4 italic uppercase">Jurisdictional Law</div>
+               <div class="text-2xl font-black text-slate-950 italic">Federal Court of Canada / Toronto Hub</div>
+            </div>
+         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section Research Track -->
+  <section class="py-40 bg-slate-950 text-white text-center relative overflow-hidden border-t border-white/5">
+     <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-black/20 to-transparent"></div>
+    <div class="container-wide">
+      <h2 class="text-7xl md:text-[11rem] font-black tracking-tighter uppercase leading-none italic opacity-30 mb-12">MSA Protocol.</h2>
+      <p class="mx-auto max-w-2xl text-2xl text-slate-500 font-bold tracking-tight italic leading-relaxed uppercase">Request a formal Master Service Agreement or pilot track addendum.</p>
+      <div class="mt-16 group">
+        <a href="/contact" class="inline-flex h-20 items-center justify-center rounded-full bg-white px-14 text-[11px] font-black uppercase tracking-[0.4em] text-slate-900 transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-white/20 italic">
+          Request Agreement →
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

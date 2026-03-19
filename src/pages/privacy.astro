@@ -1,0 +1,94 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Privacy Policy" description="Clarifid's commitment to data residency, hashing, and zero-PII persistence under GDPR/CCPA.">
+  <section class="pt-32 pb-24 mesh-gradient-refined border-b border-slate-100 relative overflow-hidden">
+    <div class="container-wide relative z-10">
+      <div class="max-w-4xl animate-fade-in text-left">
+        <div class="inline-flex items-center gap-2 rounded-full border border-slate-200/40 bg-slate-50 px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.4em] text-slate-900 shadow-sm">
+           Protocol: Privacy_v4.0_ENCLAVE
+        </div>
+        <h1 class="mt-12 text-6xl font-black text-slate-900 md:text-8xl tracking-tighter leading-[0.85] uppercase italic">Privacy <br/>By Design.</h1>
+        <p class="mt-12 max-w-xl text-2xl leading-relaxed text-slate-400 font-bold tracking-tight italic">
+          Privacy is not a policy—it is a technical constraint. Clarifid is architected to operate with zero persistent PII at the edge.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white relative">
+    <div class="container-wide">
+      <div class="grid lg:grid-cols-2 gap-24 items-start">
+         <div class="max-w-3xl space-y-24">
+           <div>
+             <h2 class="text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 italic">01. Signal Hashing</h2>
+             <p class="text-xl text-slate-500 font-bold leading-relaxed italic">All identity signals are hashed in the browser or at the local sidecar node before reaching our inference engine. Raw PII (SSN, Names, SIN) never enters our database hubs—only forensic hashes remain.</p>
+           </div>
+
+           <div>
+             <h2 class="text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 italic">02. Data Residency</h2>
+             <p class="text-xl text-slate-500 font-bold leading-relaxed italic">Using our edge-native architecture, inference occurs in the jurisdiction where the target lender is located (e.g., US data stays in our San Francisco hub). No cross-border persistent transfers of raw PII.</p>
+           </div>
+
+           <div>
+             <h2 class="text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 italic">03. Right to Audit</h2>
+             <p class="text-xl text-slate-500 font-bold leading-relaxed italic">Our 'Glass Box' principle extends to privacy. Partners can audit the exact signal vectors and transformations used in their dedicated sidecar instances through our cryptographic audit log.</p>
+           </div>
+
+           <div class="p-16 rounded-[3rem] bg-slate-950 text-white shadow-2xl overflow-hidden relative group">
+              <div class="absolute -right-10 -top-10 size-40 bg-white/5 rounded-full group-hover:scale-150 transition-transform duration-1000 blur-3xl"></div>
+              <h4 class="text-3xl font-black tracking-tighter mb-10 uppercase leading-none italic uppercase">Compliance <br/>Anchors.</h4>
+              <div class="grid grid-cols-3 gap-8 mt-10">
+                 {['GDPR', 'CCPA', 'FCRA', 'PIPEDA'].map(term => (
+                   <div class="border-l border-white/20 pl-6 py-2 group-hover:border-black transition-colors">
+                      <span class="text-[10px] font-black tracking-widest text-slate-500 uppercase">{term}</span>
+                      <p class="mt-2 text-sm font-black text-black uppercase tracking-widest italic leading-none">ACTIVE</p>
+                   </div>
+                 ))}
+              </div>
+           </div>
+         </div>
+
+         <!-- Right Side: Forensic Privacy Visualizer -->
+         <div class="bg-slate-50 rounded-[3rem] p-16 border border-slate-100 relative group overflow-hidden sticky top-32">
+            <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 mb-12 border-b border-slate-200 pb-4 inline-block">Privacy Protocol Visualizer</h4>
+            <div class="space-y-12">
+               {[
+                 { t: "Browser/App Layer", d: "Local SDK generates signal hashes—SSN is never sent in plaintext." },
+                 { t: "Sidecar Layer", d: "gRPC handshake via mTLS. In-memory processing within hardware enclave." },
+                 { t: "Inference Layer", d: "Forensic logic applied to hashes. Raw data never touches permanent disk." },
+                 { t: "Reporting Layer", d: "Truth reports contain TRP-codes, never original PII markers." }
+               ].map((step, idx) => (
+                 <div class="flex items-start gap-8 group/step">
+                    <span class="text-xs font-mono text-slate-300 font-black">P_0{idx + 1}</span>
+                    <div class="border-l-2 border-slate-100 pl-8 group-hover/step:border-black transition-all py-1">
+                       <h5 class="text-xl font-black uppercase italic text-slate-950 leading-none mb-2">{step.t}</h5>
+                       <p class="text-sm text-slate-400 font-bold italic">{step.d}</p>
+                    </div>
+                 </div>
+               ))}
+            </div>
+            <div class="mt-20 pt-10 border-t border-slate-200">
+               <div class="text-[9px] font-black uppercase tracking-widest text-slate-300 mb-4 italic uppercase">Encryption Standard</div>
+               <div class="text-2xl font-black text-slate-950 italic">AES_GCM_ENCLAVE_ROOT_V4</div>
+            </div>
+         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-40 bg-slate-950 text-white text-center relative overflow-hidden border-t border-white/5">
+     <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-black/20 to-transparent"></div>
+    <div class="container-wide">
+      <h2 class="text-6xl md:text-[10rem] font-black tracking-tighter text-white uppercase leading-[0.8] italic mb-12">Clear <br/>Trust.</h2>
+      <p class="mt-10 mx-auto max-w-2xl text-2xl text-slate-500 font-bold tracking-tight italic leading-relaxed uppercase">For detailed data processing agreements or security whitepapers, please inquire directly.</p>
+      <div class="mt-16 group">
+        <a href="/contact" class="inline-flex h-20 items-center justify-center rounded-full bg-white px-14 text-[11px] font-black uppercase tracking-[0.4em] text-slate-900 transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-white/20 italic">
+          Inquire Privacy Hub →
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

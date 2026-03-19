@@ -1,0 +1,170 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Mortgage Fraud Intelligence" description="Deep forensic AI for digital mortgage applications. Traceable income verification and synthetic identity protection.">
+  <section class="pt-32 pb-24 mesh-gradient-refined border-b border-slate-100 relative overflow-hidden">
+    <div class="container-wide relative z-10">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+         <div class="max-w-4xl animate-fade-in text-left">
+            <div class="inline-flex items-center gap-2 rounded-full border border-slate-200/40 bg-slate-50 px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.4em] text-slate-900">
+               Vertical: High-Value Real Estate
+            </div>
+            <h1 class="mt-10 text-6xl font-black text-slate-900 md:text-8xl tracking-tighter leading-[0.9] mb-12 uppercase italic">Mortgage <br/>Gateway.</h1>
+            <p class="mt-10 max-w-xl text-xl leading-relaxed text-slate-400 font-bold tracking-tight italic">Protecting the world's most critical asset class with traceable, glass-box forensics.</p>
+            
+            <div class="mt-12 flex gap-4">
+               <a href="/contact" class="inline-flex h-14 items-center justify-center rounded-full bg-slate-900 px-10 text-[10px] font-black uppercase tracking-widest text-white transition-all hover:-translate-y-1 active:scale-95 shadow-lg shadow-slate-900/10">Inquire Spec</a>
+               <div class="inline-flex h-14 items-center px-10 rounded-full border border-slate-100 text-[10px] font-black uppercase tracking-widest text-slate-300">Active Node: 401_MTG</div>
+            </div>
+         </div>
+
+         <!-- Right Column: Minimalist Placeholder -->
+         <div class="hidden lg:flex justify-center relative">
+            <div class="relative w-full aspect-square max-w-sm flex items-center justify-center">
+               <div class="size-64 rounded-full bg-slate-50/50 border border-slate-100 flex items-center justify-center">
+                  <span class="size-3 rounded-full bg-emerald-500 animate-pulse"></span>
+               </div>
+            </div>
+         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white relative">
+    <div class="container-wide border-b border-slate-100 pb-32">
+      <div class="grid gap-24 lg:grid-cols-2 lg:items-center">
+         <div class="space-y-12">
+            <h2 class="text-4xl md:text-6xl font-black tracking-tighter text-slate-900 uppercase leading-none italic">Forensic <br/>Origination.</h2>
+            <p class="text-lg text-slate-500 font-bold leading-relaxed italic">Mortgage fraud is evolving. From sophisticated synthetic identities to AI-driven income tampering, traditional scoring methods are no longer sufficient.</p>
+            
+            <div class="grid gap-10 mt-12 border-t border-slate-100 pt-12">
+               {[
+                 { t: "Income Validation", d: "Behavioral anomalies in digital statement uploads. We track the 'digital ink' of statement modifications." },
+                 { t: "Synthetic Guard", d: "Exposing identity rings targeting homebuyers. Cross-referencing trillions of historical PII hashes." },
+                 { t: "Asset Verification", d: "Real-time linkage between stated assets and global signal feeds, ensuring collateral stability." }
+               ].map(item => (
+                 <div class="flex items-start gap-6 group hover:translate-x-4 transition-transform">
+                    <div class="size-2 bg-emerald-500 mt-2 rounded-full group-hover:scale-150 transition-transform"></div>
+                    <div>
+                        <h4 class="text-xl font-black text-slate-900 uppercase tracking-tighter leading-none group-hover:text-emerald-500 transition-colors uppercase">{item.t}</h4>
+                        <p class="text-sm text-slate-400 font-bold tracking-tight italic mt-2 leading-relaxed">{item.d}</p>
+                    </div>
+                 </div>
+               ))}
+            </div>
+         </div>
+         <div class="p-10 rounded-extreme bg-slate-50 border border-slate-100 shadow-2xl relative overflow-hidden group">
+            <div class="relative z-10 space-y-10">
+               <h3 class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-500 mb-8 border-b border-slate-200 pb-2 inline-block">Mortgage Signal Map</h3>
+               <div class="space-y-6">
+                 {['Property Record Linkage', 'Employment Assertion', 'Tax ID Stability', 'Device Fingerprint v4.0', 'Occupancy Verification'].map(signal => (
+                   <div class="flex justify-between items-center py-4 border-b border-white last:border-none group/row">
+                       <span class="text-xs font-black text-slate-900 uppercase tracking-widest group-hover/row:translate-x-2 transition-transform">{signal}</span>
+                       <span class="text-[10px] font-mono font-black text-emerald-500 italic opacity-60 group-hover/row:opacity-100">AUDITABLE_PROOF</span>
+                   </div>
+                 ))}
+               </div>
+               <div class="pt-8 text-center md:text-left">
+                  <a href="/contact" class="inline-flex h-14 items-center justify-center rounded-full bg-slate-900 px-10 text-[10px] font-black uppercase tracking-widest text-white shadow-xl shadow-slate-900/10 hover:scale-105 active:scale-95 transition-all">Consult Mortgage Spec →</a>
+               </div>
+            </div>
+         </div>
+      </div>
+    </div>
+
+    <!-- Deep Forensic Context: Added Content -->
+    <div class="container-wide pt-32">
+       <div class="grid lg:grid-cols-3 gap-16">
+          <div class="space-y-6">
+             <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 border-b border-slate-100 pb-2 inline-block">The Problem</h4>
+             <h3 class="text-3xl font-black text-slate-900 uppercase tracking-tighter leading-none italic">Black-Box <br/>Blindness.</h3>
+             <p class="text-base text-slate-500 font-bold tracking-tight italic leading-relaxed">Traditional mortgage scores offer no explanation. When a high-value loan is flagged, loan officers are left with a binary 'Yes/No' that destroys conversion and trust.</p>
+          </div>
+          <div class="space-y-6">
+             <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 border-b border-slate-100 pb-2 inline-block">The Forensic Solution</h4>
+             <h3 class="text-3xl font-black text-slate-900 uppercase tracking-tighter leading-none italic">Reasoning <br/>Paths.</h3>
+             <p class="text-base text-slate-500 font-bold tracking-tight italic leading-relaxed">Clarifid generates a 'Reasoning Path' for every mortgage application. It breaks down exactly which signals (income, identity, or asset) triggered the forensic hit, providing auditable proof for compliance.</p>
+          </div>
+          <div class="space-y-6">
+             <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 border-b border-slate-100 pb-2 inline-block">The Outcome</h4>
+             <h3 class="text-3xl font-black text-slate-900 uppercase tracking-tighter leading-none italic">Transparent <br/>Mitigation.</h3>
+             <p class="text-base text-slate-500 font-bold tracking-tight italic leading-relaxed">By understanding the 'Why', lenders can intelligently mitigate risks—requesting specific documentation instead of flat out rejecting a primary homebuyer.</p>
+          </div>
+       </div>
+
+       <div class="mt-32 p-16 rounded-[3rem] bg-slate-950 text-white relative overflow-hidden group">
+          <div class="relative z-10 grid lg:grid-cols-2 gap-24 items-center">
+             <div>
+                <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-500 mb-8">Forensic Compliance</h4>
+                <h2 class="text-5xl font-black tracking-tighter uppercase leading-tight italic mb-10">Hardened for <br/>Audit & Regulation.</h2>
+                <div class="space-y-8">
+                   {[
+                     { t: "FCRA Compliance", d: "Traceable reason codes that map directly to adverse action requirements." },
+                     { t: "Bias Protection", d: "Glass-box architecture ensures no hidden proxy variables are used in inference." },
+                     { t: "Immutable Logs", d: "Every reasoning path is stored in a secure, forensic-grade audit log." }
+                   ].map(item => (
+                     <div class="flex items-center gap-6">
+                        <div class="size-2 rounded-full bg-emerald-500 shadow-[0_0_10px_#10b981]"></div>
+                        <div>
+                           <p class="text-xs font-black uppercase tracking-widest text-white">{item.t}</p>
+                           <p class="text-xs text-slate-500 font-bold italic mt-1">{item.d}</p>
+                        </div>
+                     </div>
+                   ))}
+                </div>
+             </div>
+             <div class="hidden lg:block border border-white/10 rounded-2xl p-10 bg-white/5 backdrop-blur-xl">
+                <div class="text-[9px] font-black uppercase tracking-[0.3em] text-slate-500 mb-6 font-mono">FORENSIC_SNAPSHOT_401</div>
+                <div class="space-y-4 font-mono text-[10px]">
+                   <div class="flex justify-between border-b border-white/5 pb-2">
+                      <span class="text-slate-400">Node_ID:</span>
+                      <span class="text-emerald-500">MTG_GRID_ALPHA</span>
+                   </div>
+                   <div class="flex justify-between border-b border-white/5 pb-2">
+                      <span class="text-slate-400">PII_Hash:</span>
+                      <span class="text-white">SHA256:7f9a...e412</span>
+                   </div>
+                   <div class="flex justify-between border-b border-white/5 pb-2">
+                      <span class="text-slate-400">Reason_Code:</span>
+                      <span class="text-white">R_104: INC_DISC</span>
+                   </div>
+                   <div class="flex justify-between border-b border-white/5 pb-2">
+                      <span class="text-slate-400">Proof_Anchor:</span>
+                      <span class="text-emerald-500">VERIFIED_SOURCE_4</span>
+                   </div>
+                </div>
+                <div class="mt-8 pt-8 border-t border-white/10 text-[9px] font-black text-slate-500 uppercase tracking-widest">
+                   Traceable Reasoning Path (TRP) v2.5
+                </div>
+             </div>
+          </div>
+       </div>
+    </div>
+  </section>
+
+  <!-- Navigation Path Bar -->
+  <section class="py-24 bg-slate-950 text-white overflow-hidden relative border-t border-white/5">
+    <div class="container-wide">
+       <div class="flex flex-col md:flex-row items-center justify-between gap-16">
+          <div class="text-left flex-1">
+              <h2 class="text-5xl md:text-8xl font-black tracking-tighter uppercase leading-none italic">Next Track.</h2>
+              <p class="mt-8 text-slate-500 font-black tracking-tighter uppercase text-lg italic tracking-widest leading-none">High-speed verification for auto dealerships.</p>
+              <div class="mt-12 group">
+                <a href="/solutions/auto" class="inline-flex h-14 items-center justify-center rounded-full bg-white px-12 text-[10px] font-black uppercase tracking-[0.3em] text-slate-900 transition-all hover:translate-x-2 active:scale-95 shadow-xl shadow-white/10">
+                  Auto Forensics Hub →
+                </a>
+              </div>
+          </div>
+          <div class="flex-1 max-w-sm w-full border-l border-white/10 pl-16 py-8 hidden lg:block text-left group">
+             <div class="text-[10px] font-black tracking-[0.4em] text-slate-500 uppercase mb-8 italic">Alternative Context</div>
+             <ul class="space-y-6">
+                <li><a href="/solutions/personal" class="text-2xl font-black text-white hover:text-emerald-500 transition-colors uppercase tracking-tighter">Personal Hub</a></li>
+                <li><a href="/industries" class="text-2xl font-black text-white hover:text-emerald-500 transition-colors uppercase tracking-tighter">All Vertical Specs</a></li>
+                <li><a href="/technology" class="text-2xl font-black text-white hover:text-emerald-500 transition-colors uppercase tracking-tighter italic">Deep XAI Engine</a></li>
+             </ul>
+          </div>
+       </div>
+    </div>
+  </section>
+</Layout>

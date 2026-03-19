@@ -1,0 +1,162 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Technology" description="Deep dive into Clarifid's Glass Box AI architecture, reasoning reports, and edge-native inference.">
+  <section class="pt-32 pb-24 mesh-gradient-refined border-b border-slate-100 relative overflow-hidden">
+    <div class="container-wide relative z-10">
+      <div class="max-w-4xl animate-fade-in text-left">
+        <div class="inline-flex items-center gap-2 rounded-full border border-slate-200/40 bg-slate-50 px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.2em] text-slate-900 shadow-sm">
+           Forensic Stack: XAI v4.0
+        </div>
+        <h1 class="mt-12 text-6xl font-black text-slate-900 md:text-8xl tracking-tighter leading-[0.85] uppercase italic">Glass Box <br/>Inference.</h1>
+        <p class="mt-12 max-w-xl text-2xl leading-relaxed text-slate-400 font-bold tracking-tight italic">
+          We replace traditional black-box scores with a high-fidelity reasoning engine. Understand the science of <a href="/product" class="text-slate-900 underline decoration-black/30 hover:decoration-black transition-all font-black">traceable signals</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white relative">
+    <div class="container-wide border-b border-slate-100 pb-32">
+      <div class="grid gap-24 lg:grid-cols-2 lg:items-center">
+        <div class="space-y-12">
+          <h2 class="text-4xl md:text-6xl font-black tracking-tighter text-slate-900 mb-8 uppercase leading-none italic">Beyond <br/>Probabilities.</h2>
+          <p class="text-xl text-slate-500 font-bold leading-relaxed mb-6 italic">Standard AI models produce a score—a singular number between 0 and 1. In high-stakes lending, a score without context is a liability. It's not enough to know *if* a loan is risky; you must know *why*.</p>
+          <p class="text-xl text-slate-500 font-bold leading-relaxed mb-10 italic">Clarifid's architecture is built on the <strong>Reasoning Path</strong>—a step-by-step breakdown of how the model arrived at its conclusion. Each step is an auditable assertion that can be verified and explained to regulators.</p>
+          <div class="pt-12 border-t border-slate-100">
+             <a href="/security" class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-900 border-b-2 border-slate-900 pb-2 hover:text-black hover:border-black transition-all">Explore Security Guardrails →</a>
+          </div>
+        </div>
+        <div class="space-y-8">
+          {[
+            { tag: "Layer 01", title: "Signal Normalization", desc: "Raw data from thousands of sources is normalized into a standard forensic format, removing noise and bias indicators." },
+            { tag: "Layer 02", title: "Assertion Engine", desc: "The model executes thousands of parallel 'reasoning scripts'—logical proof paths that attempt to validate applicant claims against global linkage graphs." },
+            { tag: "Layer 03", title: "TRP Protocol", desc: "The TRP (Traceable Reasoning Path) protocol translates deep neural inferences into human-readable <a href='/product' class='underline'>reason codes</a> and natural language justifications." }
+          ].map(layer => (
+            <div class="rounded-[2.5rem] border border-slate-100 bg-slate-50/50 p-10 hover:border-slate-900 transition-all shadow-sm group">
+              <span class="text-[10px] font-black uppercase tracking-[0.2em] text-slate-300 group-hover:text-slate-900 transition-colors italic">{layer.tag}</span>
+              <h3 class="mt-4 text-3xl font-black text-slate-900 tracking-tighter uppercase leading-none italic">{layer.title}</h3>
+              <p class="mt-4 text-slate-400 font-bold text-base tracking-tight leading-relaxed italic" set:html={layer.desc}></p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <!-- Technical Deep Dive: Added Content -->
+    <div class="container-wide pt-32">
+       <div class="grid lg:grid-cols-2 gap-24 items-start">
+          <div class="space-y-12">
+             <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 border-b border-slate-100 pb-2 inline-block">Architecture</h4>
+             <h2 class="text-5xl md:text-7xl font-black text-slate-900 tracking-tighter uppercase leading-[0.85] italic mb-10">Sidecar <br/>Intelligence.</h2>
+             <p class="text-xl text-slate-500 font-bold italic tracking-tight leading-relaxed">Unlike traditional fraud APIs that introduce latency and data persistence risks, Clarifid deploys as an <strong>Edge Sidecar</strong>. Your applicant PII never leaves your infrastructure; the model comes to your data.</p>
+             <div class="space-y-8">
+                {[
+                  { t: "gRPC Communication", d: "Zero-latency, binary-encoded data transfer between your lending core and Clarifid." },
+                  { t: "Hardware Enclaves", d: "Inference runs in secure, encrypted hardware enclaves (SGX/TEE) at the edge." },
+                  { t: "Zero-Knowledge Proofs", d: "Validating identity signals without ever deciphering the raw underlying PII." }
+                ].map(spec => (
+                  <div class="flex items-start gap-6 border-l-2 border-slate-100 pl-8 group hover:border-black transition-all">
+                     <div>
+                        <p class="text-xs font-black uppercase tracking-widest text-slate-900">{spec.t}</p>
+                        <p class="text-sm text-slate-500 font-bold italic mt-1 leading-relaxed">{spec.d}</p>
+                     </div>
+                  </div>
+                ))}
+             </div>
+          </div>
+          <div class="bg-slate-950 rounded-[3rem] p-16 text-white overflow-hidden relative group">
+             <div class="absolute inset-0 opacity-[0.03] pointer-events-none">
+                <div class="h-full w-full bg-[radial-gradient(circle_at_center,_white_1px,_transparent_1px)] bg-[size:30px:30px]"></div>
+             </div>
+             <div class="relative z-10">
+                <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-500 mb-12 border-b border-white/10 pb-4 inline-block">Forensic Protocol Visualizer</h4>
+                <div class="space-y-16">
+                   <div class="relative border-l border-black/30 pl-10 pb-12">
+                      <div class="absolute left-[-5px] top-0 size-[9px] rounded-full bg-black shadow-[0_0_12px_#10b981]"></div>
+                      <h5 class="text-xl font-black uppercase italic tracking-tighter mb-4 text-black">01. Initialization</h5>
+                      <p class="text-sm text-slate-500 font-bold italic tracking-tight">Sidecar handshake via secure gRPC. Applicant PII is hashed locally.</p>
+                   </div>
+                   <div class="relative border-l border-slate-800 pl-10 pb-12">
+                      <div class="absolute left-[-5px] top-0 size-[9px] rounded-full bg-slate-800"></div>
+                      <h5 class="text-xl font-black uppercase italic tracking-tighter mb-4">02. Inference Loop</h5>
+                      <p class="text-sm text-slate-500 font-bold italic tracking-tight">Parallel reasoning paths attempt to prove/disprove ID stability assertions.</p>
+                   </div>
+                   <div class="relative border-l border-slate-800 pl-10">
+                      <div class="absolute left-[-5px] top-0 size-[9px] rounded-full bg-slate-800"></div>
+                      <h5 class="text-xl font-black uppercase italic tracking-tighter mb-4">03. Reasoning Output</h5>
+                      <p class="text-sm text-slate-500 font-bold italic tracking-tight">Return TRP-report with actionable reason codes (TR_104, TR_901).</p>
+                   </div>
+                </div>
+                <div class="mt-20 flex justify-between items-end border-t border-white/5 pt-12">
+                   <div>
+                      <div class="text-[9px] font-black uppercase tracking-widest text-slate-500 mb-2">Protocol Health</div>
+                      <div class="text-lg font-black text-black italic uppercase">Operational_Active</div>
+                   </div>
+                   <div class="text-[10px] font-mono text-slate-800 font-black">XAI_SIDE_CORE_V4</div>
+                </div>
+             </div>
+          </div>
+       </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-black text-white overflow-hidden relative border-y border-white/5">
+     <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-black/20 to-transparent"></div>
+    <div class="container-wide">
+      <div class="grid gap-12 md:grid-cols-3">
+         {[
+           { val: "300ms", label: "P99 LATENCY", desc: "Predictable, sub-second global edge inference." },
+           { val: "2k+", label: "SIGNALS", desc: "Traceable signals processed per application." },
+           { val: "0.0", label: "PII PERSISTENCE", desc: "Mathematically guaranteed zero data storage." }
+         ].map(stat => (
+           <div class="text-center md:text-left border-l border-white/5 pl-8 hover:border-black transition-all group">
+              <h4 class="text-4xl font-black tracking-tighter text-white mb-2 group-hover:text-black transition-colors uppercase italic">{stat.val}</h4>
+              <p class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-500 mb-2">{stat.label}</p>
+              <p class="text-sm text-slate-400 font-bold tracking-tight leading-relaxed italic">{stat.desc}</p>
+           </div>
+         ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white border-b border-slate-100">
+     <div class="container-wide text-center">
+        <h2 class="text-5xl md:text-[9rem] font-black tracking-tighter mb-12 uppercase text-slate-900 leading-[0.8] italic">Edge Native.</h2>
+        <p class="max-w-2xl mx-auto text-2xl text-slate-400 font-bold tracking-tight leading-relaxed mb-24 italic">Deployed as a serverless sidecar. Intelligence happens exactly where your application lives.</p>
+        <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+           {['mTLS Encryption', 'Hardware Enclaves', 'Signal Hashing', 'Sub-second Decisioning'].map(feature => (
+              <div class="py-12 border-b border-slate-950 flex flex-col items-center group cursor-default">
+                 <span class="text-[11px] font-black uppercase tracking-[0.4em] text-slate-900 group-hover:text-black transition-colors italic">{feature}</span>
+              </div>
+           ))}
+        </div>
+     </div>
+  </section>
+
+  <!-- Next Step Section -->
+  <section class="py-24 bg-slate-950 text-white overflow-hidden relative">
+    <div class="container-wide">
+       <div class="flex flex-col md:flex-row items-center justify-between gap-16 text-center md:text-left">
+          <div class="max-w-2xl">
+              <h2 class="text-5xl md:text-8xl font-black tracking-tighter uppercase leading-none italic">Next Step.</h2>
+              <p class="mt-6 text-slate-500 font-black tracking-tighter uppercase text-xl italic tracking-widest">See how we adapt to Mortgage, Auto, and Personal lending.</p>
+              <div class="mt-12 group">
+                <a href="/industries" class="inline-flex h-16 items-center justify-center rounded-full bg-white px-12 text-[10px] font-black uppercase tracking-[0.3em] text-slate-900 transition-all hover:translate-x-2 active:scale-95 shadow-xl shadow-white/10 italic">
+                  See Use Cases →
+                </a>
+              </div>
+          </div>
+          <div class="flex-1 max-w-sm w-full border-l border-white/10 pl-16 py-8 hidden lg:block text-left group">
+             <div class="text-[10px] font-black tracking-[0.4em] text-slate-500 uppercase mb-10 italic">Alternative Resource</div>
+             <ul class="space-y-8">
+                <li><a href="/product" class="text-3xl font-black text-white hover:text-black transition-colors uppercase tracking-tighter italic">Product Spec</a></li>
+                <li><a href="/partners" class="text-3xl font-black text-white hover:text-black transition-colors uppercase tracking-tighter italic">Partner Network</a></li>
+                <li><a href="/developers" class="text-3xl font-black text-white hover:text-black transition-colors uppercase tracking-tighter italic">SDK Guide</a></li>
+             </ul>
+          </div>
+       </div>
+    </div>
+  </section>
+</Layout>

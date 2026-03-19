@@ -2,90 +2,115 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Partners" description="Technology partner program. Integrate Clarifid with Socure, Sift, SEON, Jumio, Signifyd.">
-  <section class="mx-auto max-w-5xl px-6 py-24">
-    <h1 class="font-serif text-4xl font-normal text-slate-900 md:text-5xl">Partners</h1>
-    <p class="mt-6 max-w-xl text-lg text-slate-600">
-      We operate as a Technology Partner/OEM. Our partner programs are built for the missing module—explainable fraud intelligence—that platforms embed or resell.
-    </p>
-  </section>
-
-  <section class="border-t border-slate-200">
-    <div class="mx-auto max-w-5xl px-6 py-24">
-      <h2 class="font-serif text-2xl font-normal text-slate-900 md:text-3xl">Priority partnership targets</h2>
-      <div class="mt-8 space-y-8">
-        <div class="border-l-2 border-slate-200 pl-6">
-          <h3 class="font-medium text-slate-900">Socure — RiskOS</h3>
-          <p class="mt-2 text-slate-600">XAI module for lending-specific transparency in RiskOS. Natural-language Reasoning Reports for every flag, reducing manual review time by 40% in mortgage and tenant screening.</p>
+<Layout title="Partners" description="Technology partner program for modern risk orchestration platforms. OEM and strategic integration tracks.">
+  <section class="pt-32 pb-24 mesh-gradient-refined border-b border-slate-100 relative overflow-hidden">
+    <div class="container-wide relative z-10">
+      <div class="max-w-4xl animate-fade-in text-left">
+        <div class="inline-flex items-center gap-3 rounded-full border border-slate-200/40 bg-slate-50 px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.2em] text-slate-900 shadow-sm">
+           Global OEM Network v4.0
         </div>
-        <div class="border-l-2 border-slate-200 pl-6">
-          <h3 class="font-medium text-slate-900">SEON — Strategic Alliance</h3>
-          <p class="mt-2 text-slate-600">Lending-native fraud data enrichment layer. Mortgage-specific fraud logic that embeds directly into the Strategic Alliance track.</p>
-        </div>
-        <div class="border-l-2 border-slate-200 pl-6">
-          <h3 class="font-medium text-slate-900">Sift — Technology Partner</h3>
-          <p class="mt-2 text-slate-600">Explainable rules engine reducing false positives by 30%.</p>
-        </div>
-        <div class="border-l-2 border-slate-200 pl-6">
-          <h3 class="font-medium text-slate-900">Jumio — Technology Partner</h3>
-          <p class="mt-2 text-slate-600">Anti-injection deepfake defense for financial onboarding. Hardware-anchored verification adds Injection Attack protection for high-value financial onboarding.</p>
-        </div>
-        <div class="border-l-2 border-slate-200 pl-6">
-          <h3 class="font-medium text-slate-900">Signifyd — Platform/Integration Partner</h3>
-          <p class="mt-2 text-slate-600">Post-approval monitoring for lending fraud signals.</p>
-        </div>
+        <h1 class="mt-12 text-6xl font-black text-slate-900 md:text-8xl tracking-tighter leading-[0.85] uppercase italic">Integration <br/>Synergy.</h1>
+        <p class="mt-12 max-w-xl text-2xl leading-relaxed text-slate-400 font-bold tracking-tight italic">
+          Clarifid operates as the 'Invisible Module' for the world's leading risk orchestration platforms and high-stakes lenders.
+        </p>
       </div>
     </div>
   </section>
 
-  <section class="border-t border-slate-200">
-    <div class="mx-auto max-w-5xl px-6 py-24">
-      <h2 class="font-serif text-2xl font-normal text-slate-900 md:text-3xl">Partnership benefits</h2>
-      <ul class="mt-8 space-y-3 text-slate-600">
-        <li class="flex items-start gap-3">
-          <span class="text-slate-400">—</span>
-          <span>Self-serve API key generation and sandbox environment</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="text-slate-400">—</span>
-          <span>mTLS certificate provisioning</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="text-slate-400">—</span>
-          <span>Per-partner rule configuration and threshold adjustments</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="text-slate-400">—</span>
-          <span>Configurable webhooks for decision alerts and threshold breaches</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="text-slate-400">—</span>
-          <span>Data residency controls for PIPEDA/CCPA/GDPR</span>
-        </li>
-      </ul>
+  <section class="section-padding bg-white relative overflow-hidden">
+    <div class="container-wide border-b border-slate-100 pb-32">
+       <div class="grid lg:grid-cols-2 gap-32 items-center">
+          <div class="space-y-12">
+             <h2 class="text-4xl md:text-7xl font-black tracking-tighter text-slate-900 uppercase leading-[0.85] italic">Partner <br/>Ecosystem.</h2>
+             <p class="text-xl text-slate-500 font-bold italic leading-relaxed">We don't replace your risk stack—we harden it. Clarifid partners gain access to a singular, edge-native forensic layer that translates raw signals into auditable Reasoning Reports.</p>
+          </div>
+          <div class="p-16 rounded-[3.5rem] bg-slate-950 text-white shadow-2xl relative overflow-hidden group">
+             <div class="space-y-12 relative z-10">
+                {[
+                  { t: "OEM Sidecar", d: "Deeply embedded inference kernels for orchestration platforms." },
+                  { t: "Strategic Alliance", d: "Joint go-to-market for high-value lending segments." }
+                ].map(track => (
+                  <div class="group/line">
+                    <h4 class="text-3xl font-black text-white tracking-tighter uppercase mb-4 italic leading-none group-hover/line:text-black transition-colors uppercase">{track.t}</h4>
+                    <p class="text-base text-slate-500 font-bold italic tracking-tight leading-relaxed">{track.d}</p>
+                  </div>
+                ))}
+             </div>
+          </div>
+       </div>
+    </div>
+
+    <!-- Partner Tracks: Added Content -->
+    <div class="container-wide pt-32">
+       <div class="grid lg:grid-cols-3 gap-16 mb-32">
+          <div class="p-12 rounded-[2.5rem] border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-2xl transition-all group">
+             <div class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-300 mb-8 italic">P_TRACK_01</div>
+             <h3 class="text-3xl font-black text-slate-900 uppercase italic tracking-tighter mb-6 leading-none">Technology <br/>OEM.</h3>
+             <p class="text-base text-slate-400 font-bold italic tracking-tight leading-relaxed mb-10">Embed Clarifid directly into your product offering. Full white-label capabilities with mTLS encryption and hardware isolation.</p>
+             <a href="/contact" class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-900 group-hover:text-black transition-colors">Inquire OEM →</a>
+          </div>
+          <div class="p-12 rounded-[2.5rem] border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-2xl transition-all group">
+             <div class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-300 mb-8 italic">P_TRACK_02</div>
+             <h3 class="text-3xl font-black text-slate-900 uppercase italic tracking-tighter mb-6 leading-none">Strategic <br/>Referral.</h3>
+             <p class="text-base text-slate-400 font-bold italic tracking-tight leading-relaxed mb-10">Earn revenue by introducing Clarifid to your lending network. We handle the technical enclave deployment and forensic onboarding.</p>
+             <a href="/contact" class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-900 group-hover:text-black transition-colors">Inquire Referral →</a>
+          </div>
+          <div class="p-12 rounded-[2.5rem] border border-slate-100 bg-slate-50 hover:bg-white hover:shadow-2xl transition-all group">
+             <div class="text-[9px] font-black uppercase tracking-[0.4em] text-slate-300 mb-8 italic">P_TRACK_03</div>
+             <h3 class="text-3xl font-black text-slate-900 uppercase italic tracking-tighter mb-6 leading-none">Security <br/>Alliance.</h3>
+             <p class="text-base text-slate-400 font-bold italic tracking-tight leading-relaxed mb-10">Collaborate on the future of zero-knowledge identity proofing and secure edge enclavement standards.</p>
+             <a href="/contact" class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-900 group-hover:text-black transition-colors">Inquire Alliance →</a>
+          </div>
+       </div>
+
+       <!-- White-label Content Expanded -->
+       <div class="grid lg:grid-cols-2 gap-24 lg:items-center">
+          <div>
+             <h2 class="text-5xl md:text-8xl font-black tracking-tighter uppercase text-slate-950 italic leading-[0.85] mb-10">White-label <br/>Intelligence.</h2>
+             <p class="text-xl text-slate-500 font-bold italic tracking-tight leading-relaxed mb-16">Infrastructure designed for multi-tenant scaling with total data residency control. Deploy a Clarifid enclave on your terms.</p>
+             <ul class="space-y-10 group">
+                {[
+                  { t: "Self-serve Provisioning", d: "Spin up new client enclaves in milliseconds." },
+                  { t: "mTLS Key Management", d: "Full control over encryption handshakes." },
+                  { t: "Multi-Cloud Mesh", d: "Consistent forensic logic across AWS, GCP, and On-Prem." }
+                ].map(benefit => (
+                  <li class="flex items-start gap-8 border-l border-slate-100 pl-10 group-hover:border-slate-950 transition-colors py-2">
+                    <div>
+                       <span class="text-2xl font-black text-slate-900 tracking-tighter uppercase italic leading-none">{benefit.t}</span>
+                       <p class="mt-2 text-sm text-slate-400 font-bold italic">{benefit.d}</p>
+                    </div>
+                  </li>
+                ))}
+             </ul>
+          </div>
+          <div class="bg-slate-50 rounded-[3rem] p-16 border border-slate-100 relative group overflow-hidden shadow-2xl">
+              <div class="space-y-12">
+                 <h4 class="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 mb-8 italic">Partner_Synergy_Interface</h4>
+                 <div class="space-y-6">
+                    {['Inference Latency: 0.1ms', 'Uptime SLA: 99.99%', 'Compliance Anchor: Active', 'Sidecar Health: Nominal'].map(status => (
+                      <div class="flex justify-between items-center py-4 border-b border-white group-hover:border-slate-200 transition-all">
+                         <span class="text-xs font-black text-slate-950 uppercase italic tracking-tighter">{status.split(':')[0]}</span>
+                         <span class="text-[10px] font-mono font-black text-black underline underline-offset-4 decoration-black/30">{status.split(':')[1]}</span>
+                      </div>
+                    ))}
+                 </div>
+                 <div class="pt-12">
+                    <p class="text-xs text-slate-400 font-black uppercase italic tracking-widest text-center">Global Partner Mesh Protocol v4.0</p>
+                 </div>
+              </div>
+          </div>
+       </div>
     </div>
   </section>
 
-  <section class="border-t border-slate-200">
-    <div class="mx-auto max-w-5xl px-6 py-24">
-      <h2 class="font-serif text-2xl font-normal text-slate-900 md:text-3xl">Entry strategy</h2>
-      <div class="mt-8 grid gap-8 md:grid-cols-3">
-        <div>
-          <h3 class="font-medium text-slate-900">Phase 1: Partner-First</h3>
-          <p class="mt-2 text-sm text-slate-500">Sell as OEM/white-label module. Per-transaction fees or revenue share. Immediate distribution via partner customer base.</p>
-        </div>
-        <div>
-          <h3 class="font-medium text-slate-900">Phase 2: Direct + Partner</h3>
-          <p class="mt-2 text-sm text-slate-500">Launch direct API for mid-market. Self-serve onboarding, transparent pricing. Case studies from partner deployments.</p>
-        </div>
-        <div>
-          <h3 class="font-medium text-slate-900">Phase 3: Platform Expansion</h3>
-          <p class="mt-2 text-sm text-slate-500">Post-origination monitoring. Canadian market. International compliance modules. Fraud-loss guarantee program.</p>
-        </div>
-      </div>
-      <div class="mt-12">
-        <a href="/contact" class="rounded-md border border-slate-900 px-5 py-2.5 text-sm font-medium text-slate-900 hover:bg-slate-900 hover:text-white transition-colors">
-          Start a partnership
+  <!-- CTA Section -->
+  <section class="py-40 bg-slate-950 text-white text-center relative overflow-hidden">
+    <div class="container-wide">
+      <h2 class="text-6xl md:text-[9.5rem] font-black tracking-tighter uppercase italic leading-[0.85] mb-10">Expand Your <br/>Mesh.</h2>
+      <p class="mt-10 mx-auto max-w-xl text-2xl text-slate-500 font-bold tracking-tight italic leading-relaxed uppercase">Join the select group of strategic partners defining the future of transparent lending.</p>
+      <div class="mt-16">
+        <a href="/contact" class="inline-flex h-20 items-center justify-center rounded-full bg-white px-14 text-[11px] font-black uppercase tracking-[0.4em] text-slate-900 transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-white/20 italic">
+          Initiate Partnership →
         </a>
       </div>
     </div>
